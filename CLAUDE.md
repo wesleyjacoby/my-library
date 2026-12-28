@@ -6,7 +6,7 @@ This file carries over the decisions from the planning chat on claude.ai, so a f
 
 A static PWA (hosted on GitHub Pages, no build step) of personalised interactive chapter books. First reader: the owner's eldest daughter, nearly 10, on an iPad. She is reading chapter books with a parent at the moment (large type, short paragraphs, lots of dialogue). The aim is to get her excited about reading.
 
-Repo: `wesleyjacoby/my-library`. Live site: `https://wesleyjacoby.github.io/my-library/`.
+Repo: `wesleyjacoby/my-library`. Live site: `https://plotling.wesleyjacoby.com/` (GitHub Pages; the old github.io address redirects).
 
 ## Design decisions (already agreed)
 
@@ -74,7 +74,7 @@ The owner wants prose that does not sound AI-written: **no em dashes**, avoid "l
 
 ## Name and icon (v39)
 - The app is called **Plotling** (`APP_NAME` in js/config.js, plus index.html title, manifest name and short name). Trademark and store checks for the name were clear at the time of choosing; planned domains are plotlingstories.com and plotling.co.za.
-- Do NOT rename these internals, because that would erase saved progress or break old backups: the storage keys `mylib.v2` / `mylib.v1`, the backup file's `app: 'my-library'` id (js/store.js, js/parent.js), the repo name `my-library` and the GitHub Pages URL, and the `my-library-vNN` cache prefix in sw.js. The installed iPad app is tied to the page URL, so moving to a new address later needs a backup and restore first (Grown-ups > Save backup, then Restore on the new address).
+- Do NOT rename these internals, because that would erase saved progress or break old backups: the storage keys `mylib.v2` / `mylib.v1`, the backup file's `app: 'my-library'` id (js/store.js, js/parent.js), the repo name `my-library`, and the `my-library-vNN` cache prefix in sw.js. The installed iPad app is tied to the page URL, so the move to plotling.wesleyjacoby.com (Dec 2026), like any later one, needs a backup and restore (Grown-ups > Save backup, then Restore on the new address).
 - Icon: a green sprout that forks in two (the story choices) growing out of an open book, on the navy night gradient. Files: icons/icon-192.png, icon-512.png, icon-maskable-512.png (mark at 66% for the safe zone) and apple-touch-icon.png (180). The same mark is drawn in js/logo.js for the library header. iOS reads the Home Screen icon and title when the app is added, so the iPad needs the app removed and re-added to show the new icon and name (back up first).
 - Cache is `my-library-v39`.
 
